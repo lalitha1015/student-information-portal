@@ -1,0 +1,220 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f5fb;
+    color: #252545;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #25245b;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    color: #ffffff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffcc66;
+}
+
+/* Home Section */
+.hero {
+    background: linear-gradient(120deg, #5145c7, #9285f2);
+    color: white;
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #ffcc66;
+    color: #25245b;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: white;
+}
+
+/* Common Sections */
+section:not(.hero) {
+    padding: 45px 7%;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #5145c7;
+}
+
+/* Student Profile */
+.profile-card {
+    background-color: white;
+    padding: 25px;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000012;
+    line-height: 2;
+    border-left: 5px solid #6255d9;
+}
+
+/* Attendance Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    width: 250px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #00000012;
+}
+
+.card h1 {
+    color: #6255d9;
+    margin: 15px;
+    font-size: 35px;
+}
+
+/* Timetable */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    text-align: center;
+}
+
+th {
+    background-color: #5145c7;
+    color: white;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #dddddd;
+}
+
+tr:nth-child(even) {
+    background-color: #efedff;
+}
+
+/* Announcements */
+.notice {
+    background-color: white;
+    margin: 15px auto;
+    padding: 20px;
+    max-width: 850px;
+    border-radius: 10px;
+    border-left: 5px solid #6255d9;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+.notice h3 {
+    color: #5145c7;
+    margin-bottom: 10px;
+}
+
+/* Contact Section */
+#contact {
+    text-align: center;
+    background-color: #eae9ff;
+    line-height: 2;
+}
+
+/* Footer */
+footer {
+    background-color: #25245b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+        line-height: 2.5;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero {
+        padding: 65px 6%;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+    th, td {
+        padding: 8px 4px;
+    }
+}
